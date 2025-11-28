@@ -5,6 +5,7 @@ This is such a great project.
 # Group members
 
 The group members of this project are:
+Matthijs
 
 
 # How to install 
