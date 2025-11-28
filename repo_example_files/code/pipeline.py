@@ -12,7 +12,7 @@ df = pd.read_csv('../data/football_wages.csv')
 X = df.drop(columns=["log_wages", "nationality_name"])
 y = df["log_wages"]
 
-# 2. Train / test split
+# 2. Train / test split kaas
 X_train, X_test, y_train, y_test = train_test_split(
     X, y,
     test_size=0.2,
