@@ -9,7 +9,7 @@
 - How to track changes as you work on files using a version control system called Git (GitHub Desktop tool)
 - How to collaborate effectively, and disseminate code & other documents using Github
 
-### Lessons
+### Lessons #comment 
 
 [01 Introduction](https://github.com/tomviering/Github-Capstone/blob/master/lessons/01_Intro_to_versioning.md)
 
